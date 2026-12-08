@@ -8,8 +8,6 @@ Chicago. Feel free to contact me!
 
 Reach me:
  - [LinkedIn](https://www.linkedin.com/in/ryanipark/)
- - [Twitter](https://www.twitter.com/ryanipark/)
- - [My website](https://ryanipark.com)
  - ryanpark@usa.com
 
 ## Most recent completed project - Auto parts webstore
