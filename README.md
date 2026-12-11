@@ -2,11 +2,11 @@
 
 ## [What I'm exploring now](https://github.com/ryanipark/playwright-testing)
 Learning and building a test automation framework using Playwright(TS/JS)
-	End-to-end UI and API testing
-	Page Object Model Architecture
-	Custom fixtures
-	Session authentication
-	REST API testing	
+	- End-to-end UI and API testing
+	- Page Object Model Architecture
+	- Custom fixtures
+	- Session authentication
+	- REST API testing	
 	
 -----------------------------------------------------------------------
 
