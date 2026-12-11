@@ -1,21 +1,21 @@
 
 
-# Ryan Park
- Hello! I am a graduate from Northern Illinois University, where I received my undergrad in 
- Computer Science with an emphasis in software development. Some of my  interests include video games, foreign cars,
-and time outdoors. I am  currently located in the northwest suburbs of
-Chicago. Feel free to contact me!
+## [What I'm exploring now](https://github.com/ryanipark/playwright-testing)
+Learning and building a test automation framework using Playwright(TS/JS)
+	End-to-end UI and API testing
+	Page Object Model Architecture
+	Custom fixtures
+	Session authentication
+	REST API testing	
+	
+-----------------------------------------------------------------------
 
-Reach me:
- - [LinkedIn](https://www.linkedin.com/in/ryanipark/)
- - ryanpark@usa.com
 
 ## Most recent completed project - Auto parts webstore
    
    **[Link to repository](https://github.com/467Group3A/rimjobs)**  
-   **[~~Live site~~](https://rimjobs.store)**
 
-**About the project:**   I am working in a team of four people to create an Auto Parts web store that uses technologies we have not been exposed to before. We have chosen the following tools in attempt to set some clear opportunities for learning. This website is based off a mechanic shop from a game called Saints Row.
+**About the project:**   I worked in a team of four people to create an Auto Parts web store that uses technologies we have not been exposed to before. We have chosen the following tools in attempt to set some clear opportunities for learning. This website is based off a mechanic shop from a game called Saints Row.
 
 **Project specifications:**  
 - The store must utilize a read only legacy database and understand that the contents of it might change at any moment. (This DB holds the parts the site sells)
@@ -94,11 +94,4 @@ https://user-images.githubusercontent.com/98127886/190940122-9c9440df-535a-4b5d-
  - [iOS Mobile development](https://github.com/ryanipark/ios)
  - [Computer Architecture](https://github.com/ryanipark/computer-architecture)
  - [Operating System Principles](https://github.com/ryanipark/os)
-
-
-
-## Recipe Web/Mobile Application
-   **[Link to repository](https://github.com/ryanipark/recipe-web-app)**
-   
-   **Description:**  I'm in the process of making a recipe web application; it will allow for users to create/share/modify recipes. After the web application is stable, I will also develop a mobile application.
 
