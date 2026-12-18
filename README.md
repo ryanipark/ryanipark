@@ -6,6 +6,13 @@ Learning and building a [test automation framework](https://github.com/ryanipark
 * Session authentication
 * REST API testing
 
+Learning and building another [test automation framework](https://github.com/ryanipark/selenium-java-testing) using **Selenium (Java)**
+- WebDriver architecture and explicit/implicit waits
+- Page Object Model (POM) and Page Factory
+- JUnit 5 test execution and assertions
+- Maven dependency management and project structure
+- Cross-browser and headless test execution
+
 	
 -----------------------------------------------------------------------
 
