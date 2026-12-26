@@ -1,17 +1,16 @@
 ### Currently Building
-Learning and building a [test automation framework](https://github.com/ryanipark/playwright-testing) using **Playwright (TS/JS)**
-* End-to-end UI testing
-* Page Object Model (POM) architecture
-* Custom fixtures
-* Session authentication
-* REST API testing
+[Playwright Test Automation Framework](https://github.com/ryanipark/playwright-testing) (**TypeScript / JavaScript**)
+- End-to-end UI testing with Page Object Model (POM) architecture
+- Custom fixtures and authenticated session state (`storageState`)
+- REST API testing (CRUD, auth, filtering, and negative testing)
+- Network interception (`page.route()`) for API mocking and UI asset resilience
+- GitHub Actions CI workflows
 
-Learning and building another [test automation framework](https://github.com/ryanipark/selenium-java-testing) using **Selenium (Java)**
-- WebDriver architecture and explicit/implicit waits
-- Page Object Model (POM) and Page Factory
+[Selenium Test Automation Framework](https://github.com/ryanipark/selenium-java-testing) (**Java / Maven / JUnit 5**)
+- WebDriver architecture with shared `BaseTest` setup and teardown
+- Page Object Model (POM) architecture (`LoginPage`, `InventoryPage`)
 - JUnit 5 test execution and assertions
-- Maven dependency management and project structure
-- Cross-browser and headless test execution
+- REST API testing (`GoREST`) with GitHub Actions CI integration
 
 	
 -----------------------------------------------------------------------
